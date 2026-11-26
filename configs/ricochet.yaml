@@ -1,0 +1,22 @@
+seed: 2026
+data:
+  dir: data
+  sets:
+    train: [80000, false]
+    val: [2000, false]
+    test: [2000, false]
+    train_hard: [8000, true]
+    val_hard: [300, true]
+    test_hard: [300, true]
+model:
+  d: 64
+  layers: 6
+  heads: 4
+train:
+  threads: 2
+  epochs: 6
+  batch: 256
+  lr: 0.002
+  weight_decay: 0.05
+  random_samples: 240000
+weights: weights/ricochet.pt
