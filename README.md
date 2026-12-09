@@ -27,3 +27,9 @@ python -m ricochet generate
 python -m ricochet train
 ```
 
+## Evaluation
+
+```bash
+python -m ricochet evaluate
+```
+
