@@ -33,3 +33,23 @@ python -m ricochet train
 python -m ricochet evaluate
 ```
 
+## Export
+
+```bash
+python -m ricochet export --out examples/ricochet.html
+```
+
+## Experimental Results
+
+| Test Set | Puzzles | Solved ↑ | Optimal ↑ |
+|---|---:|---:|---:|
+| Random | 1,869 | 100% | 96.7% |
+| Hard | 300 | 100% | 59.7% |
+
+Optimality is measured against the shortest solution computed by BFS.
+
+<h2>Solution Demo · <a href="https://chiangyueh.github.io/Ricochet/examples/">Play Online</a></h2>
+
+<p align="center">
+  <img src="examples/ricochet.gif" width="400">
+</p>
