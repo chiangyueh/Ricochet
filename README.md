@@ -48,7 +48,7 @@ python -m ricochet export --out examples/ricochet.html
 
 Optimality is measured against the shortest solution computed by BFS.
 
-<h2>Solution Demo · <a href="https://chiangyueh.github.io/Ricochet/examples/">Play Online</a></h2>
+<h2>Solution Demo · <a href="https://chiangyueh.github.io/Transformer-Ricochet-Robots-Solver/examples/">Play Online</a></h2>
 
 <p align="center">
   <img src="examples/ricochet.gif" width="400">
